@@ -14,34 +14,40 @@ A modular, extensible AI-powered newsletter generation system with support for m
 ## Project Structure
 
 ```
-new_implementation/
+ai_news_letter_agency/
 ├── src/
 │   ├── search_providers/     # Search provider implementations
+│   │   ├── __init__.py
 │   │   ├── base.py
 │   │   ├── duckduckgo_provider.py
 │   │   └── tavily_provider.py
 │   ├── llm_clients/          # LLM client implementations
+│   │   ├── __init__.py
 │   │   ├── base.py
 │   │   └── ollama_client.py
 │   ├── agents/               # AI agent definitions
+│   │   ├── __init__.py
 │   │   ├── base.py
 │   │   ├── search_agent.py
 │   │   ├── writer_agent.py
 │   │   ├── editor_agent.py
 │   │   └── triage_agent.py
 │   ├── workflow_engine/      # Workflow orchestration
+│   │   ├── __init__.py
 │   │   ├── base.py
 │   │   ├── simple_workflow.py
 │   │   └── multi_agent_workflow.py
 │   └── output_manager/       # File I/O management
+│       ├── __init__.py
 │       └── manager.py
 ├── input_data/               # Input directory for topics
-├── output_data/              # Output directory for newsletters
+│   └── example_topics.json
 ├── main.py                   # CLI entry point
 ├── config.py                 # Configuration management
 ├── .env.example              # Example environment variables
 ├── .gitignore
 ├── requirements.txt
+├── LICENSE
 ├── README.md
 └── AGENTS.md
 ```
