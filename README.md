@@ -1,5 +1,17 @@
 # AI Newsletter Generator
 
+[![Python](https://img.shields.io/badge/Python-3.8+-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Swarm](https://img.shields.io/badge/Swarm-Multi--Agent%20Framework-412991?logo=openai&logoColor=white)](https://github.com/openai/swarm)
+[![Ollama](https://img.shields.io/badge/Ollama-Local%20LLM-000000?logo=ollama&logoColor=white)](https://ollama.com/)
+[![OpenAI Compatible](https://img.shields.io/badge/OpenAI-Compatible-412991?logo=openai&logoColor=white)](https://platform.openai.com/)
+[![DuckDuckGo](https://img.shields.io/badge/DuckDuckGo-Search-DE5833?logo=duckduckgo&logoColor=white)](https://duckduckgo.com/)
+[![Tavily](https://img.shields.io/badge/Tavily-Search%20API-FF6B6B)](https://tavily.com/)
+[![Multi-Agent](https://img.shields.io/badge/AI-Multi--Agent%20System-success)](https://github.com/openai/swarm)
+[![CLI](https://img.shields.io/badge/Interface-CLI-4ECDC4?logo=windowsterminal&logoColor=white)]()
+[![Newsletter](https://img.shields.io/badge/Type-AI%20Newsletter-orange)]()
+[![License](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
+[![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-blueviolet)](AGENTS.md)
+
 A modular, extensible AI-powered newsletter generation system with support for multiple search providers and LLM backends.
 
 ## Features
